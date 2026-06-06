@@ -8,7 +8,7 @@
 
 ### Fecha de Inicio: 15-03-2021
 
-### Fecha de Finalización: DD-MM-YYYY
+### Fecha de Finalización: 06-2021
 
 ## Breve descripción del proyecto
 
